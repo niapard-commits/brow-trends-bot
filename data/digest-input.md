@@ -1,4 +1,4 @@
-# Threads: збір за 2026-11-15
+# Threads: збір за 2026-11-22
 Дописів: 1
 
 ## brow lamination (1)
